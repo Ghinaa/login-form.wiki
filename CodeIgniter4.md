@@ -71,10 +71,10 @@ Masukkan templates/header, templates/content, templates/footer seperti dibawah i
 Ganti $routes->setDefaultController(‘Home’) menjadi $routes->setDefaultController(‘User’) dan $routes->get(‘/’, ‘Home::index’;) menjadi $routes->get(‘/’, ‘User::index’;)
 ![22](https://user-images.githubusercontent.com/62321231/87164454-a4cfbe00-c27d-11ea-8528-2cb9f9e66469.png)
 
-Bagian line 16-17 ditambahkan <?= base_url(‘tamplate’) ?>
+Bagian line 16-17 ditambahkan   <?= base_url(‘tamplate’) ?>
 ![23](https://user-images.githubusercontent.com/62321231/87164459-a5685480-c27d-11ea-8e7e-9eadb20b1051.png)
 
-Bagian line 12-13 ditambahkan <?= base_url(‘tamplate’) ?>
+Bagian line 12-13 ditambahkan   <?= base_url(‘tamplate’) ?>
 ![24](https://user-images.githubusercontent.com/62321231/87164460-a6998180-c27d-11ea-83df-dcca0552dff1.png)
 
 Tampilan Login
